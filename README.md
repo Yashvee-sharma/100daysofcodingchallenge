@@ -3,14 +3,14 @@
 This repository contains solutions for the **100 Days of Code in C Programming** challenge at UPES, following the curriculum and challenge schedule hosted at [100 Days of Code — UPES](https://maitysoumik.github.io/basic-coding-with-c/).
 
 ## 📌 Schedule & Structure
-- **Phase 1 (Days 1–50):** 2 problems per day (Programs 1 to 100)
-- **Start Date:** August 10, 2026
-- **Mid-Sem Break:** September 5 – September 10, 2026 (Paused after Day 28; resumed on September 11 with Day 29)
-- **Phase 1 Completion:** October 2, 2026
+- **Phase 1 (Days 1–50):** 2 problems per day (Programs 1 to 100) — August 10, 2026 to October 2, 2026
+  - *Mid-Sem Break:* September 5 – September 10, 2026 (Paused after Day 28; resumed on September 11 with Day 29)
+- **Phase 2 (Days 51–100):** 1 problem per day (Programs 101 to 150) — October 3, 2026 to November 21, 2026
+- **Total:** 100 Days, 150 Programs completed.
 
 ---
 
-## 📂 Index of Programs
+## 📂 Phase 1: Days 1 to 50 (Programs 1–100)
 
 | Day | Date | Program 1 | Program 2 | Topics Covered |
 | :--- | :--- | :--- | :--- | :--- |
@@ -65,3 +65,60 @@ This repository contains solutions for the **100 Days of Code in C Programming**
 | **Day 48** | 2026-09-30 | `program95.c` (Q95) | `program96.c` (Q96) | String rotation, Word order preserve |
 | **Day 49** | 2026-10-01 | `program97.c` (Q97) | `program98.c` (Q98) | Initials of name, Initials with surname |
 | **Day 50** | 2026-10-02 | `program99.c` (Q99) | `program100.c` (Q100) | Date format conversion, Sub-strings |
+
+---
+
+## 📂 Phase 2: Days 51 to 100 (Programs 101–150)
+
+| Day | Date | Program | Section | Topic / Problem Statement |
+| :--- | :--- | :--- | :--- | :--- |
+| **Day 51** | 2026-10-03 | `program101.c` (Q101) | Logic Enhancers | Write a Program to take a sorted array(say nums[]) and an inte... |
+| **Day 52** | 2026-10-04 | `program102.c` (Q102) | Logic Enhancers | Write a Program to take a sorted array arr[] and an integer x ... |
+| **Day 53** | 2026-10-05 | `program103.c` (Q103) | Logic Enhancers | Write a Program to take an array of integers as input, calcula... |
+| **Day 54** | 2026-10-06 | `program104.c` (Q104) | Logic Enhancers | Write a Program to take a positive integer n as input, and fin... |
+| **Day 55** | 2026-10-07 | `program105.c` (Q105) | Logic Enhancers | Write a program to take an integer array nums of size n, and p... |
+| **Day 56** | 2026-10-08 | `program106.c` (Q106) | Logic Enhancers | Write a program to take an array arr[] of integers as input, t... |
+| **Day 57** | 2026-10-09 | `program107.c` (Q107) | Logic Enhancers | Write a program to take an array arr[] of integers as input, t... |
+| **Day 58** | 2026-10-10 | `program108.c` (Q108) | Logic Enhancers | Write a Program to take an integer array nums |
+| **Day 59** | 2026-10-11 | `program109.c` (Q109) | Logic Enhancers | Write a program to take an integer array arr and an integer k ... |
+| **Day 60** | 2026-10-12 | `program110.c` (Q110) | Logic Enhancers | Write a program to take an integer array arr and an integer k ... |
+| **Day 61** | 2026-10-13 | `program111.c` (Q111) | Logic Enhancers | Write a program to take an integer array arr and an integer k ... |
+| **Day 62** | 2026-10-14 | `program112.c` (Q112) | Logic Enhancers | Write a program to take an integer array arr as input |
+| **Day 63** | 2026-10-15 | `program113.c` (Q113) | Logic Enhancers | Write a program to take an integer array arr and an integer k ... |
+| **Day 64** | 2026-10-16 | `program114.c` (Q114) | Logic Enhancers | Write a program to take a string s as input |
+| **Day 65** | 2026-10-17 | `program115.c` (Q115) | Logic Enhancers | Write a program to take two strings s and t as inputs (assume ... |
+| **Day 66** | 2026-10-18 | `program116.c` (Q116) | Logic Enhancers | Write a program to take an integer array nums which contains o... |
+| **Day 67** | 2026-10-19 | `program117.c` (Q117) | Logic Enhancers | Write a program to take two sorted arrays of size m and n as i... |
+| **Day 68** | 2026-10-20 | `program118.c` (Q118) | Logic Enhancers | Write a program to take an input array of size n |
+| **Day 69** | 2026-10-21 | `program119.c` (Q119) | Logic Enhancers | Write a program to take an integer array as input |
+| **Day 70** | 2026-10-22 | `program120.c` (Q120) | File Handling | Write a program to take a string input |
+| **Day 71** | 2026-10-23 | `program121.c` (Q121) | File Handling | Write a C program that creates a text file named info |
+| **Day 72** | 2026-10-24 | `program122.c` (Q122) | File Handling | Write a C program that opens an existing file (e |
+| **Day 73** | 2026-10-25 | `program123.c` (Q123) | File Handling | Read a text file and count the total number of characters, wor... |
+| **Day 74** | 2026-10-26 | `program124.c` (Q124) | File Handling | Take two filenames from the user – a source file and a destina... |
+| **Day 75** | 2026-10-27 | `program125.c` (Q125) | File Handling | Open an existing file in append mode and allow the user to ent... |
+| **Day 76** | 2026-10-28 | `program126.c` (Q126) | File Handling | Ask the user for a filename |
+| **Day 77** | 2026-10-29 | `program127.c` (Q127) | File Handling | Write a program that reads text from input |
+| **Day 78** | 2026-10-30 | `program128.c` (Q128) | File Handling | Read a text file and count how many vowels and consonants are ... |
+| **Day 79** | 2026-10-31 | `program129.c` (Q129) | File Handling | A file numbers |
+| **Day 80** | 2026-11-01 | `program130.c` (Q130) | File Handling | Store multiple student records (name, roll number, marks) into... |
+| **Day 81** | 2026-11-02 | `program131.c` (Q131) | Enum | Create an enumeration for days (SUNDAY to SATURDAY) and print ... |
+| **Day 82** | 2026-11-03 | `program132.c` (Q132) | Enum | Define an enum for traffic lights (RED, YELLOW, GREEN) and pri... |
+| **Day 83** | 2026-11-04 | `program133.c` (Q133) | Enum | Create an enum for months and print how many days each month has |
+| **Day 84** | 2026-11-05 | `program134.c` (Q134) | Enum | Define an enum with SUCCESS, FAILURE, and TIMEOUT, and print m... |
+| **Day 85** | 2026-11-06 | `program135.c` (Q135) | Enum | Assign explicit values starting from 10 and print them |
+| **Day 86** | 2026-11-07 | `program136.c` (Q136) | Enum | Use enum to represent menu choices (ADD, SUBTRACT, MULTIPLY) a... |
+| **Day 87** | 2026-11-08 | `program137.c` (Q137) | Enum | Create an enum for user roles (ADMIN, USER, GUEST) and display... |
+| **Day 88** | 2026-11-09 | `program138.c` (Q138) | Enum | Print all enum names and integer values using a loop |
+| **Day 89** | 2026-11-10 | `program139.c` (Q139) | Enum | Show that enums store integers by printing assigned values |
+| **Day 90** | 2026-11-11 | `program140.c` (Q140) | Enum | Define a struct with enum Gender and print person's gender |
+| **Day 91** | 2026-11-12 | `program141.c` (Q141) | Enum | Define a structure Student with name, roll_no, and marks, then... |
+| **Day 92** | 2026-11-13 | `program142.c` (Q142) | Enum | Store details of 5 students in an array of structures and prin... |
+| **Day 93** | 2026-11-14 | `program143.c` (Q143) | Enum | Find and print the student with the highest marks |
+| **Day 94** | 2026-11-15 | `program144.c` (Q144) | Enum | Write a function that accepts a structure as parameter and pri... |
+| **Day 95** | 2026-11-16 | `program145.c` (Q145) | Enum | Return a structure containing top student's details from a fun... |
+| **Day 96** | 2026-11-17 | `program146.c` (Q146) | Enum | Create Employee structure with nested Date structure for joini... |
+| **Day 97** | 2026-11-18 | `program147.c` (Q147) | Enum | Store employee data in a binary file using fwrite() and read u... |
+| **Day 98** | 2026-11-19 | `program148.c` (Q148) | Enum | Take two structs as input and check if they are identical |
+| **Day 99** | 2026-11-20 | `program149.c` (Q149) | Enum | Use malloc() to allocate structure memory dynamically and prin... |
+| **Day 100** | 2026-11-21 | `program150.c` (Q150) | Enum | Use pointer to struct to modify and display data using -> oper... |
