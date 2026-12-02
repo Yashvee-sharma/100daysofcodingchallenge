@@ -117,8 +117,4 @@ This repository contains solutions for the **100 Days of Code in C Programming**
 | **Day 93** | 2026-11-14 | `program143.c` (Q143) | Enum | Find and print the student with the highest marks |
 | **Day 94** | 2026-11-15 | `program144.c` (Q144) | Enum | Write a function that accepts a structure as parameter and pri... |
 | **Day 95** | 2026-11-16 | `program145.c` (Q145) | Enum | Return a structure containing top student's details from a fun... |
-| **Day 96** | 2026-11-17 | `program146.c` (Q146) | Enum | Create Employee structure with nested Date structure for joini... |
-| **Day 97** | 2026-11-18 | `program147.c` (Q147) | Enum | Store employee data in a binary file using fwrite() and read u... |
-| **Day 98** | 2026-11-19 | `program148.c` (Q148) | Enum | Take two structs as input and check if they are identical |
-| **Day 99** | 2026-11-20 | `program149.c` (Q149) | Enum | Use malloc() to allocate structure memory dynamically and prin... |
-| **Day 100** | 2026-11-21 | `program150.c` (Q150) | Enum | Use pointer to struct to modify and display data using -> oper... |
+
